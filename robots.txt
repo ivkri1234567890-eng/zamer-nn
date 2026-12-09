@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+
+Sitemap: https://ivkri1234567890-eng.github.io/zamer-nn/sitemap.xml
