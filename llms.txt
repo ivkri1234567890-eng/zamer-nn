@@ -15,3 +15,4 @@
 ## Услуги
 - [Выездной лазерный обмер](https://ivkri1234567890-eng.github.io/zamer-nn/)
 - [План по размерам без выезда](https://ivkri1234567890-eng.github.io/zamer-nn/online.html)
+- [Бесплатный калькулятор площади и сметы, пример чертежа](https://ivkri1234567890-eng.github.io/zamer-nn/calculator.html)
